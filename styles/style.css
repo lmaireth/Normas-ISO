@@ -77,3 +77,77 @@ button {
     background-color: #e56700;
 }
 
+.hero {
+    width: 100%;
+    min-height: 480px;
+    padding: 5% 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+    background:
+        linear-gradient(90deg, rgba(10, 15, 28, 0.92), rgba(10, 15, 28, 0.35)),
+        url("/assets/images/software.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    width: 60%;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #ff7900;
+}
+
+.hero-content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    margin-bottom: 25px;
+    width: 90%;
+}
+
+.hero-info {
+    width: 34%;
+    background-color: white;
+    color: #171923;
+    padding: 2.5%;
+    border-radius: 12px;
+}
+
+.hero-info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.hero-info p {
+    font-size: 14px;
+}
+
+.hero-info ul {
+    list-style: none;
+    margin-top: 5%;
+}
+
+.hero-info li {
+    margin: 4% 0;
+    font-size: 14px;
+}
+
+.hero-info li i {
+    color: #ff7900;
+    margin-right: 8px;
+    font-size: 17px;
+}
+

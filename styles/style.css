@@ -347,3 +347,36 @@ button {
     color: #555;
 }
 
+.benefits {
+    background-color: #ffffff;
+}
+
+.benefit-cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5%;
+    text-align: center;
+}
+
+.benefit-card {
+    padding: 2% 3%;
+    text-align: center;
+}
+
+.benefit-icon {
+    color: #ff7900;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.benefit-card h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.benefit-card p {
+    color: #555;
+    font-size: 14px;
+}
+

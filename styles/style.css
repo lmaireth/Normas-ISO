@@ -380,3 +380,60 @@ button {
     font-size: 14px;
 }
 
+.comparison {
+    background-color: #f1f2f4;
+}
+
+.comparison-cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3%;
+}
+
+.comparison-card {
+    background-color: white;
+    border: 1px solid #dedee2;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.comparison-card h3 {
+    background-color: #222;
+    color: white;
+    padding: 3%;
+    font-size: 20px;
+}
+
+.comparison-card:nth-child(2) h3 {
+    background-color: #ff7900;
+}
+
+.comparison-card h4 {
+    color: #ff7900;
+    font-size: 22px;
+    margin-top: 3%;
+}
+
+.comparison-card > p {
+    margin-bottom: 3%;
+    font-size: 14px;
+}
+
+.comparison-card ul {
+    list-style: none;
+    padding: 0 10% 5%;
+    text-align: left;
+}
+
+.comparison-card li {
+    margin: 2% 0;
+    font-size: 14px;
+}
+
+.comparison-card li i {
+    color: #ff7900;
+    margin-right: 8px;
+}
+

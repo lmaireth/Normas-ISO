@@ -655,3 +655,166 @@ button {
 
 }
 
+@media (max-width: 920px) {
+
+    .header {
+        padding: 2% 4%;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    .hero {
+        padding: 6% 5%;
+        min-height: 400px;
+        gap: 3%;
+    }
+
+    .hero-content {
+        width: 55%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-info {
+        width: 42%;
+        padding: 3%;
+    }
+
+    .hero-info h3 {
+        font-size: 17px;
+    }
+
+    .hero-info li {
+        font-size: 13px;
+    }
+
+    .info-strip {
+        padding: 3% 5%;
+    }
+
+    .strip-icons {
+        width: 40%;
+        font-size: 22px;
+        gap: 10px;
+    }
+
+    .section {
+        padding: 6% 5%;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
+
+    .norma-card,
+    .norma-card2 {
+        gap: 4%;
+    }
+
+    .norma-card > img,
+    .norma-card2 > img {
+        width: 43%;
+        height: 220px;
+    }
+
+    .norma-text {
+        width: 53%;
+    }
+
+    .norma-text h3 {
+        font-size: 20px;
+    }
+
+    .norma-text h4 {
+        font-size: 15px;
+    }
+
+    .norma-text p {
+        font-size: 14px;
+    }
+
+    .detail-section {
+        padding: 5%;
+        gap: 4%;
+    }
+
+    .detail-image,
+    .detail-text {
+        width: 48%;
+    }
+
+    .detail-image img {
+        height: 220px;
+    }
+
+    .detail-text h2 {
+        font-size: 20px;
+    }
+
+    .detail-item h3 {
+        font-size: 14px;
+    }
+
+    .detail-item p {
+        font-size: 13px;
+    }
+
+    .comparison-cards {
+        gap: 3%;
+    }
+
+    .comparison-card h3 {
+        font-size: 18px;
+    }
+
+    .comparison-card li {
+        font-size: 13px;
+    }
+
+    .testimonial-cards {
+        gap: 3%;
+    }
+
+    .testimonial {
+        padding: 6% 3%;
+    }
+
+    .testimonial p {
+        font-size: 13px;
+    }
+
+    .testimonial h3 {
+        font-size: 14px;
+    }
+
+    .banner {
+        padding: 5%;
+    }
+
+    .contact form {
+        width: 95%;
+    }
+
+}
+

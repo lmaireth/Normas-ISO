@@ -506,3 +506,71 @@ button {
     margin-bottom: 18px;
 }
 
+.contact {
+    background-color: #ffffff;
+}
+
+.contact form {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3%;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 2%;
+    border: 1px solid #d9dce3;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #ff7900;
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.contact form .btn {
+    align-self: center;
+    min-width: 200px;
+    border: none;
+}
+
+.footer {
+    width: 100%;
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 2.5% 2%;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #ddd;
+    margin-top: 8px;
+}
+
+

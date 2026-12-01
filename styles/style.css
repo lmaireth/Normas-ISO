@@ -151,3 +151,109 @@ button {
     font-size: 17px;
 }
 
+.info-strip {
+    width: 100%;
+    padding: 2% 8%;
+    background-color: #f1f2f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3%;
+}
+
+.info-strip h3 {
+    font-size: 17px;
+}
+
+.info-strip p {
+    color: #555;
+    font-size: 14px;
+}
+
+.strip-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 45%;
+    color: #657087;
+    font-size: 28px;
+}
+
+.section {
+    width: 100%;
+    padding: 5% 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 4%;
+}
+
+.section-title h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+    color: #151a30;
+}
+
+.section-title h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 3px;
+    background-color: #ff7900;
+    margin: 8px auto;
+}
+
+.section-title p {
+    color: #555;
+    font-size: 15px;
+}
+
+.normas-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.norma-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    padding: 3% 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.norma-card > img {
+    width: 45%;
+    height: 280px;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.norma-text {
+    width: 50%;
+}
+
+.norma-text h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #171923;
+}
+
+.norma-text h3 i {
+    color: #ff7900;
+    margin-right: 5px;
+}
+
+.norma-text h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.norma-text p {
+    color: #444;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+

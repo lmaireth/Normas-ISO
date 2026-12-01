@@ -257,3 +257,24 @@ button {
     margin-bottom: 12px;
 }
 
+.norma-card2 {
+    width: 100%;
+    padding: 3% 8%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 5%;
+    background-color: #f1f2f4;
+}
+
+.norma-card2 > img {
+    width: 45%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.norma-card2 .norma-text {
+    width: 50%;
+}
+

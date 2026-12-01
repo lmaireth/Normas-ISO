@@ -1084,3 +1084,293 @@ button {
     }
 }
 
+@media (max-width: 480px) {
+
+    .header {
+        padding: 2% 3%;
+        gap: 5px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .navbar {
+        gap: 2px;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+
+    .navbar a {
+        font-size: 8px;
+        padding: 5px 3px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 6% 3%;
+        gap: 10px;
+    }
+
+    .hero-content {
+        width: 60%;
+    }
+
+    .hero-content h1 {
+        font-size: 22px;
+    }
+
+    .hero-content h2 {
+        font-size: 12px;
+    }
+
+    .hero-content p {
+        font-size: 9px;
+    }
+
+    .hero-info {
+        width: 40%;
+        padding: 3%;
+    }
+
+    .hero-info h3 {
+        font-size: 11px;
+    }
+
+    .hero-info p,
+    .hero-info li {
+        font-size: 8px;
+    }
+
+    .info-strip {
+        padding: 3%;
+        gap: 5px;
+    }
+
+    .info-strip h3 {
+        font-size: 10px;
+    }
+
+    .info-strip p {
+        font-size: 8px;
+    }
+
+    .strip-icons {
+        width: 45%;
+        gap: 5px;
+    }
+
+    .strip-icons span {
+        font-size: 10px;
+    }
+
+    .section {
+        padding: 5% 3%;
+    }
+
+    .section-title h2 {
+        font-size: 17px;
+    }
+
+    .section-title p {
+        font-size: 10px;
+    }
+
+    .norma-card,
+    .norma-card2 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 5% 3%;
+        margin: 0;
+    }
+
+    .norma-card .norma-text,
+    .norma-card2 .norma-text {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .norma-card > img,
+    .norma-card2 > img {
+        width: 75%;
+        height: 150px;
+        align-self: center;
+        object-fit: cover;
+    }
+
+    .norma-text h3 {
+        font-size: 13px;
+    }
+
+    .norma-text h4 {
+        font-size: 11px;
+    }
+
+    .norma-text p {
+        font-size: 9px;
+    }
+
+    .importance {
+        padding: 5% 3%;
+    }
+
+    .testimonial-cards {
+        gap: 10px;
+    }
+
+    .testimonial {
+        padding: 3%;
+    }
+
+    .testimonial p,
+    .quote {
+        font-size: 9px;
+    }
+
+    .detail-section,
+    .detail-section.reverse {
+        width: 100%;
+        display: flex;
+        flex-direction: column ;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 12px;
+        padding: 5% 3%;
+        margin: 0;
+    }
+
+    .detail-section .detail-text,
+    .detail-section.reverse .detail-text {
+        display: block;
+        width: 100% ;
+        min-width: 0;
+        max-width: 100%;
+        flex: none;
+        order: 1;
+        padding: 0;
+        margin: 0;
+    }
+
+    .detail-text h2 {
+        font-size: 13px;
+    }
+
+    .detail-item h3 {
+        font-size: 10px;
+    }
+
+    .detail-item p {
+        font-size: 9px;
+    }
+
+    .detail-section .detail-image,
+    .detail-section.reverse .detail-image {
+        display: block;
+        width: 75%;
+        max-width: 100%;
+        flex: none;
+        order: 2;
+        align-self: center;
+    }
+
+    .detail-image img {
+        display: block;
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .benefits {
+        padding: 5% 3%;
+    }
+
+    .benefit-cards {
+        gap: 8px;
+    }
+
+    .benefit-card {
+        padding: 3%;
+    }
+
+    .benefit-icon {
+        font-size: 15px;
+    }
+
+    .benefit-card h3 {
+        font-size: 10px;
+    }
+
+    .benefit-card p {
+        font-size: 8px;
+    }
+
+    .comparison {
+        padding: 5% 3%;
+    }
+
+    .comparison-cards {
+        gap: 8px;
+    }
+
+    .comparison-card {
+        padding: 3%;
+    }
+
+    .comparison-card h3 {
+        font-size: 11px;
+    }
+
+    .comparison-card p {
+        font-size: 8px;
+    }
+
+    .banner {
+        padding: 5% 3%;
+    }
+
+    .banner h2 {
+        font-size: 15px;
+    }
+
+    .banner p {
+        font-size: 9px;
+    }
+
+    .contact {
+        padding: 5% 3%;
+    }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    .form-group label {
+        font-size: 9px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 9px;
+        padding: 6px;
+    }
+
+    .footer {
+        padding: 5% 3%;
+    }
+
+    .footer p {
+        font-size: 8px;
+    }
+
+    .footer-icons {
+        gap: 8px;
+    }
+
+}

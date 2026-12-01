@@ -87,7 +87,7 @@ button {
     gap: 5%;
     background:
         linear-gradient(90deg, rgba(10, 15, 28, 0.92), rgba(10, 15, 28, 0.35)),
-        url("/assets/images/software.jpg");
+        url("../assets/images/software.jpg");
     background-size: cover;
     background-position: center;
     color: white;
@@ -491,7 +491,7 @@ button {
     color: white;
     background:
         linear-gradient(rgba(10, 15, 28, 0.75), rgba(10, 15, 28, 0.75)),
-        url("/assets/images/banner.jpg");
+        url("../assets/images/banner.jpg");
     background-size: cover;
     background-position: center;
 }
